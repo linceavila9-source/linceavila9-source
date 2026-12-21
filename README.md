@@ -5,6 +5,10 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Hello%2C+my+name+is+Lince;Full+Stack+%7C+AI+Integration+%7C+Cloud;Construyendo+soluciones+de+extremo+a+extremo" alt="Typing SVG" /></a>
 
 <p>
+  <a href="https://linceavila9-source.github.io/"><img src="https://img.shields.io/badge/Ver_mi_portafolio-linceavila9--source.github.io-E0A43A?style=for-the-badge&logo=githubpages&logoColor=E0A43A&labelColor=151617" height="44" alt="Ver mi portafolio" /></a>
+</p>
+
+<p>
   <a href="https://www.linkedin.com/in/lince-%C3%A1vila"><img src="https://img.shields.io/badge/LinkedIn-Lince_%C3%81vila-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:linceavila9@gmail.com"><img src="https://img.shields.io/badge/Gmail-linceavila9@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Panam%C3%A1-Veraguas-DA121A?style=for-the-badge&logo=googlemaps&logoColor=white" />
@@ -89,9 +93,9 @@ Disciplinado, con fuerte lógica de programación y rápido aprendizaje. Busco a
 ## Logros y Certificaciones Destacadas
 
 **Competencias y reconocimientos**
+- **1.er lugar local y finalista internacional — Hack4Edu 2026** con **AulaSink**
 - Finalista — **Jornada de Iniciación Científica (JIC UTP 2026)**, Universidad Tecnológica de Panamá
 - Participante — **7.ª Hackathon Copa Airlines** (DevOps, Azure, Dynatrace, API y Observabilidad)
-- Competencias internacionales de desarrollo — **Hack4Edu**
 - **COICIT 2025** — Congreso Internacional de Ciencia, Innovación y Tecnología (UTP)
 
 **Cloud y Observabilidad**
@@ -109,22 +113,27 @@ Disciplinado, con fuerte lógica de programación y rápido aprendizaje. Busco a
 
 ## Proyectos Destacados
 
+### AulaSink · Continuidad educativa sin conexión
+
+Plataforma web **offline-first** para zonas rurales o sin Internet: los cursos y las tareas se guardan en el dispositivo y se sincronizan al volver la señal. Desarrollada con el equipo **CyberEdu**, obtuvo el **1.er lugar local** en UTP Veraguas y fue **finalista internacional** en Hack4Edu 2026, entre 32 equipos de 9 países.
+
+### AI Data Analyst Assistant · Text-to-SQL
+
 <div align="center">
 
 <a href="https://github.com/linceavila9-source/ai-data-analyst-assistant">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=linceavila9-source&repo=ai-data-analyst-assistant&theme=tokyonight&hide_border=true" alt="ai-data-analyst-assistant"/> 
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=linceavila9-source&repo=ai-data-analyst-assistant&theme=tokyonight&hide_border=true" alt="ai-data-analyst-assistant"/>
 </a>
 
 <br/><br/>
 
-<a href="https:lince-ai-data-analyst.streamlit.app/">
-  <a href="https://lince-ai-data-analyst.streamlit.app/"><strong> Probar AI Data Analyst en Vivo</strong></a>
-</a>
+<a href="https://lince-ai-data-analyst.streamlit.app/"><strong>Probar AI Data Analyst en Vivo</strong></a>
+
+<br/><br/>
+
+<a href="https://linceavila9-source.github.io/#proyectos"><strong>Ver todos mis proyectos en el portafolio</strong></a>
 
 </div>
-
-
-
 
 ---
 
@@ -149,10 +158,12 @@ Bryant Myers · Anuel AA · Almighty · Anonimus
 
 ### ¡Conectemos!
 
+<a href="https://linceavila9-source.github.io/"><img src="https://img.shields.io/badge/Portafolio-Visitar-E0A43A?style=for-the-badge&logo=githubpages&logoColor=E0A43A&labelColor=151617" alt="Portafolio" /></a>
 <a href="https://www.linkedin.com/in/lince-%C3%A1vila"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:linceavila9@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
 
 </div>
+
 
