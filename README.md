@@ -117,6 +117,22 @@ Disciplinado, con fuerte lógica de programación y rápido aprendizaje. Busco a
 
 Plataforma web **offline-first** para zonas rurales o sin Internet: los cursos y las tareas se guardan en el dispositivo y se sincronizan al volver la señal. Desarrollada con el equipo **CyberEdu**, obtuvo el **1.er lugar local** en UTP Veraguas y fue **finalista internacional** en Hack4Edu 2026, entre 32 equipos de 9 países.
 
+### DataReplay · Máquina del tiempo para datos
+
+Recorre un CSV o Excel como un video, detecta picos y caídas, y señala qué segmento explica cada cambio. Hecho con **Python, Streamlit, DuckDB y Plotly**.
+
+<div align="center">
+
+<a href="https://github.com/linceavila9-source/datareplay">
+  <img src="https://raw.githubusercontent.com/linceavila9-source/datareplay/main/assets/demo.gif" width="640" alt="Demo de DataReplay"/>
+</a>
+
+<br/><br/>
+
+<a href="https://datareplay-mk7jkxe4wzvappmeuhs5vbh.streamlit.app/"><strong>Probar DataReplay en Vivo</strong></a>
+
+</div>
+
 ### AI Data Analyst Assistant · Text-to-SQL
 
 <div align="center">
